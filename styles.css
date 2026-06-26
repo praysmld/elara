@@ -1,0 +1,11 @@
+/* ELARA Design System — Global Entry Point
+ * This file is @imported by all consumers. It only contains @import lines.
+ * Do not add inline rules here.
+ */
+
+@import './fonts/fonts.css';
+@import './tokens/colors.css';
+@import './tokens/typography.css';
+@import './tokens/spacing.css';
+@import './tokens/borders.css';
+@import './tokens/motion.css';

@@ -1,0 +1,46 @@
+/* ELARA — Color Tokens
+ * Base palette extracted from the ELARA brand specification.
+ * Inspired by Florentine materials: leather, stone, linen, brass.
+ */
+
+:root {
+  /* ── Base palette ─────────────────────────────────────────── */
+  --elara-bg:         #F8F6F2; /* Barely warm white — page background  */
+  --elara-ink:        #1A1714; /* Warm near-black — primary text        */
+  --elara-stone:      #9E8572; /* Stone / mocha — leather accent        */
+  --elara-linen:      #EDE8E0; /* Linen — secondary surface             */
+  --elara-champagne:  #C9A97A; /* Champagne brass — price / highlight   */
+  --elara-dark:       #120F0D; /* Near-black — dark section background  */
+
+  /* ── Stone tints (for subtle fills) ──────────────────────── */
+  --elara-stone-12:   color-mix(in srgb, var(--elara-stone) 12%, transparent);
+  --elara-stone-18:   color-mix(in srgb, var(--elara-stone) 18%, transparent);
+  --elara-stone-30:   color-mix(in srgb, var(--elara-stone) 30%, transparent);
+
+  /* ── Ink opacity steps ────────────────────────────────────── */
+  --elara-ink-25:     color-mix(in srgb, var(--elara-ink) 25%, transparent);
+  --elara-ink-42:     color-mix(in srgb, var(--elara-ink) 42%, transparent);
+  --elara-ink-55:     color-mix(in srgb, var(--elara-ink) 55%, transparent);
+
+  /* ── Semantic aliases ─────────────────────────────────────── */
+  --color-bg:             var(--elara-bg);
+  --color-surface:        var(--elara-linen);
+  --color-surface-stone:  color-mix(in srgb, var(--elara-stone) 12%, var(--elara-bg));
+
+  --color-text:           var(--elara-ink);
+  --color-text-muted:     var(--elara-ink-55);
+  --color-text-faint:     var(--elara-ink-42);
+
+  --color-accent:         var(--elara-stone);
+  --color-accent-hover:   color-mix(in srgb, var(--elara-stone) 85%, var(--elara-ink));
+  --color-highlight:      var(--elara-champagne);
+
+  --color-dark-bg:        var(--elara-dark);
+  --color-dark-text:      var(--elara-bg);
+  --color-dark-muted:     color-mix(in srgb, var(--elara-bg) 32%, transparent);
+  --color-dark-accent:    color-mix(in srgb, var(--elara-champagne) 65%, transparent);
+
+  --color-border:         color-mix(in srgb, var(--elara-ink) 10%, transparent);
+  --color-border-strong:  color-mix(in srgb, var(--elara-ink) 22%, transparent);
+  --color-border-hairline:color-mix(in srgb, var(--elara-ink) 8%, transparent);
+}

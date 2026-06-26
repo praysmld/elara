@@ -1,0 +1,29 @@
+/* ELARA — Spacing Tokens
+ * Generous, breath-driven scale. Tighter steps at small sizes;
+ * very large steps for section-level rhythm.
+ */
+
+:root {
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   24px;
+  --space-6:   32px;
+  --space-7:   48px;
+  --space-8:   64px;
+  --space-9:   96px;
+  --space-10:  128px;
+  --space-11:  160px;
+  --space-12:  200px;
+
+  /* ── Semantic aliases ─────────────────────────────────────── */
+  --gap-card:       var(--space-8);   /* 64px — product grid gap    */
+  --gap-section:    var(--space-9);   /* 96px — section inner gap   */
+  --pad-section-v:  var(--space-10);  /* 128px — vertical section   */
+  --pad-section-h:  var(--space-8);   /* 64px — horizontal padding  */
+  --pad-card:       var(--space-6);   /* 32px — card inner padding  */
+  --pad-nav:        var(--space-6);   /* 32px — nav horizontal pad  */
+  --nav-height:     72px;
+  --page-max-w:     1320px;
+}

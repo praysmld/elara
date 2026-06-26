@@ -1,0 +1,155 @@
+/* ELARA — Global stylesheet
+ * Design tokens consolidated from /tokens, plus base + responsive rules.
+ * Fonts are loaded via next/font (see layout.tsx) and exposed as
+ * --font-display / --font-body CSS variables.
+ */
+
+:root {
+  /* ── Base palette ─────────────────────────────────────────── */
+  --elara-bg: #f8f6f2;
+  --elara-ink: #1a1714;
+  --elara-stone: #9e8572;
+  --elara-stone-hover: #8a7260;
+  --elara-linen: #ede8e0;
+  --elara-champagne: #c9a97a;
+  --elara-dark: #120f0d;
+  --elara-error: #9e1a1a;
+
+  /* ── Ink opacity steps ────────────────────────────────────── */
+  --ink-10: rgba(26, 23, 20, 0.1);
+  --ink-22: rgba(26, 23, 20, 0.22);
+  --ink-42: rgba(26, 23, 20, 0.42);
+  --ink-55: rgba(26, 23, 20, 0.55);
+  --ink-70: rgba(26, 23, 20, 0.7);
+
+  /* ── Layout ───────────────────────────────────────────────── */
+  --page-max-w: 1320px;
+  --nav-height: 72px;
+
+  /* ── Motion ───────────────────────────────────────────────── */
+  --duration-fast: 0.2s;
+  --duration-base: 0.3s;
+  --marquee-duration: 30s;
+
+  /* Font variables are injected by next/font in layout.tsx */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--elara-bg);
+  color: var(--elara-ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-weight: 300;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::placeholder {
+  color: var(--elara-ink);
+  opacity: 0.38;
+}
+
+/* Accessible, on-brand focus ring (no shadows elsewhere in the system) */
+:focus-visible {
+  outline: 2px solid var(--elara-stone);
+  outline-offset: 3px;
+}
+
+a {
+  color: inherit;
+}
+
+/* Skip-to-content link — visible only on keyboard focus */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  background: var(--elara-ink);
+  color: var(--elara-bg);
+  padding: 12px 20px;
+  font-family: var(--font-body), sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+}
+
+/* Marquee animation */
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ── Responsive breakpoints ───────────────────────────────── */
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr !important;
+    min-height: auto !important;
+  }
+  .hero-right {
+    display: none !important;
+  }
+  .prod-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .craft-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .news-grid {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+  .foot-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .prod-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .section-pad {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+  .nav-inner {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+}
+
+/* ── Reduced motion: disable the marquee + smooth scroll ──── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .marquee-track {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

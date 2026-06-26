@@ -1,0 +1,60 @@
+<!-- @dsCard group="Colors" viewport="700x200" name="Semantic Colors" subtitle="Text, surface, border, and accent roles" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 16px 20px; background: var(--elara-bg); font-family: var(--font-body); }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .chip { padding: 12px; display: flex; flex-direction: column; gap: 4px; border: 0.5px solid var(--color-border); }
+  .chip-swatch { height: 28px; }
+  .chip-name { font-size: 10px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--elara-ink); opacity: 0.6; }
+  .chip-token { font-size: 10px; color: var(--elara-stone); font-family: monospace; }
+</style>
+</head>
+<body>
+<div class="grid">
+  <div class="chip">
+    <div class="chip-swatch" style="background:var(--color-bg)"></div>
+    <div class="chip-name">Surface BG</div>
+    <div class="chip-token">--color-bg</div>
+  </div>
+  <div class="chip">
+    <div class="chip-swatch" style="background:var(--color-surface)"></div>
+    <div class="chip-name">Surface Linen</div>
+    <div class="chip-token">--color-surface</div>
+  </div>
+  <div class="chip">
+    <div class="chip-swatch" style="background:var(--color-text)"></div>
+    <div class="chip-name">Text Primary</div>
+    <div class="chip-token">--color-text</div>
+  </div>
+  <div class="chip">
+    <div class="chip-swatch" style="background:var(--color-text-muted)"></div>
+    <div class="chip-name">Text Muted</div>
+    <div class="chip-token">--color-text-muted</div>
+  </div>
+  <div class="chip">
+    <div class="chip-swatch" style="background:var(--color-accent)"></div>
+    <div class="chip-name">Accent Stone</div>
+    <div class="chip-token">--color-accent</div>
+  </div>
+  <div class="chip">
+    <div class="chip-swatch" style="background:var(--color-highlight)"></div>
+    <div class="chip-name">Highlight</div>
+    <div class="chip-token">--color-highlight</div>
+  </div>
+  <div class="chip">
+    <div class="chip-swatch" style="background:var(--color-border); border: 0.5px solid var(--color-border-strong)"></div>
+    <div class="chip-name">Border</div>
+    <div class="chip-token">--color-border</div>
+  </div>
+  <div class="chip" style="background:var(--color-dark-bg)">
+    <div class="chip-swatch" style="background:var(--color-dark-accent)"></div>
+    <div class="chip-name" style="color:var(--color-dark-muted)">Dark Accent</div>
+    <div class="chip-token" style="color:var(--color-dark-muted)">--color-dark-accent</div>
+  </div>
+</div>
+</body>
+</html>

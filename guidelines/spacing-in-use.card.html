@@ -1,0 +1,27 @@
+<!-- @dsCard group="Spacing" viewport="700x180" name="Spacing In Use" subtitle="Section, card, and component padding examples" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 16px 20px; background: var(--elara-bg); font-family: var(--font-body); display: flex; gap: 10px; align-items: flex-end; }
+  .block { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .bar-v { width: 28px; background: color-mix(in srgb, var(--elara-stone) 25%, var(--elara-linen)); }
+  .label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--elara-stone); text-align: center; }
+  .px { font-size: 9px; color: var(--elara-ink); opacity: 0.5; text-align: center; }
+  .divider { width: 0.5px; height: 100px; background: var(--color-border); align-self: center; }
+  .usage { font-size: 9px; color: var(--elara-ink); opacity: 0.4; text-align: center; max-width: 60px; line-height: 1.4; }
+</style>
+</head>
+<body>
+  <div class="block"><div class="bar-v" style="height:16px"></div><div class="label">--space-4</div><div class="px">16px</div><div class="usage">Component gap</div></div>
+  <div class="block"><div class="bar-v" style="height:24px"></div><div class="label">--space-5</div><div class="px">24px</div><div class="usage">Card padding top</div></div>
+  <div class="block"><div class="bar-v" style="height:32px"></div><div class="label">--space-6</div><div class="px">32px</div><div class="usage">Card padding</div></div>
+  <div class="block"><div class="bar-v" style="height:48px"></div><div class="label">--space-7</div><div class="px">48px</div><div class="usage">Section inner</div></div>
+  <div class="block"><div class="bar-v" style="height:64px"></div><div class="label">--space-8</div><div class="px">64px</div><div class="usage">Card gap / nav</div></div>
+  <div class="divider"></div>
+  <div class="block"><div class="bar-v" style="height:96px"></div><div class="label">--space-9</div><div class="px">96px</div><div class="usage">Vertical rhythm</div></div>
+  <div class="block"><div class="bar-v" style="height:128px"></div><div class="label">--space-10</div><div class="px">128px</div><div class="usage">Section padding V</div></div>
+</body>
+</html>

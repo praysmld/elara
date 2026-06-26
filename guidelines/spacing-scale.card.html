@@ -1,0 +1,28 @@
+<!-- @dsCard group="Spacing" viewport="700x200" name="Spacing Scale" subtitle="Token values from 4px to 200px" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 20px 28px; background: var(--elara-bg); display: flex; flex-direction: column; gap: 0; }
+  .row { display: flex; align-items: center; gap: 12px; padding: 5px 0; border-bottom: 0.5px solid var(--color-border-hairline); }
+  .row:last-child { border-bottom: none; }
+  .token { font-family: monospace; font-size: 9px; color: var(--elara-stone); min-width: 80px; }
+  .px { font-family: var(--font-body); font-size: 9px; color: var(--elara-ink); opacity: 0.5; min-width: 32px; }
+  .bar { height: 6px; background: var(--elara-stone); opacity: 0.3; flex-shrink: 0; }
+</style>
+</head>
+<body>
+  <div class="row"><span class="token">--space-1</span><span class="px">4px</span><div class="bar" style="width:4px"></div></div>
+  <div class="row"><span class="token">--space-2</span><span class="px">8px</span><div class="bar" style="width:8px"></div></div>
+  <div class="row"><span class="token">--space-3</span><span class="px">12px</span><div class="bar" style="width:12px"></div></div>
+  <div class="row"><span class="token">--space-4</span><span class="px">16px</span><div class="bar" style="width:16px"></div></div>
+  <div class="row"><span class="token">--space-5</span><span class="px">24px</span><div class="bar" style="width:24px"></div></div>
+  <div class="row"><span class="token">--space-6</span><span class="px">32px</span><div class="bar" style="width:32px"></div></div>
+  <div class="row"><span class="token">--space-7</span><span class="px">48px</span><div class="bar" style="width:48px"></div></div>
+  <div class="row"><span class="token">--space-8</span><span class="px">64px</span><div class="bar" style="width:64px"></div></div>
+  <div class="row"><span class="token">--space-9</span><span class="px">96px</span><div class="bar" style="width:96px"></div></div>
+  <div class="row"><span class="token">--space-10</span><span class="px">128px</span><div class="bar" style="width:128px"></div></div>
+</body>
+</html>

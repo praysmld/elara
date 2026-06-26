@@ -1,0 +1,13 @@
+.link {
+  font-size: 13px;
+  font-weight: 300;
+  color: #f8f6f2;
+  opacity: 0.48;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.link:hover,
+.link:focus-visible {
+  opacity: 0.85;
+}

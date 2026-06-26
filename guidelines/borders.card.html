@@ -1,0 +1,44 @@
+<!-- @dsCard group="Foundations" viewport="700x140" name="Borders & Shape" subtitle="Hairline to standard — flat surfaces, zero radius" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 20px 28px; background: var(--elara-bg); font-family: var(--font-body); display: flex; gap: 24px; align-items: center; }
+  .item { display: flex; flex-direction: column; align-items: center; gap: 8px; flex: 1; }
+  .sample { width: 100%; height: 56px; background: var(--elara-linen); }
+  .label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--elara-stone); text-align: center; }
+  .desc { font-size: 9px; color: var(--elara-ink); opacity: 0.45; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="item">
+    <div class="sample" style="border: 0.5px solid #1A1714"></div>
+    <div class="label">Hairline</div>
+    <div class="desc">0.5px — nav, marquee</div>
+  </div>
+  <div class="item">
+    <div class="sample" style="border: 1px solid #1A1714"></div>
+    <div class="label">Standard</div>
+    <div class="desc">1px — cards, inputs</div>
+  </div>
+  <div class="item">
+    <div class="sample" style="border: 1.5px solid #1A1714"></div>
+    <div class="label">Max weight</div>
+    <div class="desc">1.5px — SVG strokes</div>
+  </div>
+  <div class="item">
+    <div class="sample" style="border: 1px solid #1A1714; border-radius: 0"></div>
+    <div class="label">Radius: 0</div>
+    <div class="desc">All containers</div>
+  </div>
+  <div class="item">
+    <div class="sample" style="border: 1px solid #9E8572; border-radius: 999px; height: 36px; background: transparent; display: flex; align-items: center; justify-content: center;">
+      <span style="font-size:10px;color:var(--elara-stone);text-transform:uppercase;letter-spacing:0.1em">Tag</span>
+    </div>
+    <div class="label">Pill: 999px</div>
+    <div class="desc">Tags only</div>
+  </div>
+</body>
+</html>

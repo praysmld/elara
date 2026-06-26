@@ -1,0 +1,33 @@
+/* ELARA — Motion Tokens
+ * Restrained. All transitions are opacity shifts or subtle color changes.
+ * Never jarring. 0.2–0.3s ease.
+ */
+
+:root {
+  /* ── Durations ────────────────────────────────────────────── */
+  --duration-fast:   0.2s; /* @kind other */
+  --duration-base:   0.3s; /* @kind other */
+  --duration-slow:   0.5s; /* @kind other */
+
+  /* ── Easing ───────────────────────────────────────────────── */
+  --ease-base:   ease; /* @kind other */
+  --ease-out:    ease-out; /* @kind other */
+  --ease-in-out: ease-in-out; /* @kind other */
+
+  /* ── Reusable transition shorthands ──────────────────────── */
+  --transition-opacity:     opacity var(--duration-fast) var(--ease-base);
+  --transition-color:       color var(--duration-fast) var(--ease-base),
+                            background-color var(--duration-fast) var(--ease-base),
+                            border-color var(--duration-fast) var(--ease-base);
+  --transition-base:        var(--transition-opacity), var(--transition-color);
+  --transition-transform:   transform var(--duration-base) var(--ease-out);
+
+  /* ── Marquee ──────────────────────────────────────────────── */
+  --marquee-duration: 30s; /* @kind other */
+}
+
+/* Marquee keyframe — used by the running-text strip */
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}

@@ -1,0 +1,47 @@
+<!-- @dsCard group="Foundations" viewport="700x140" name="Motion" subtitle="Opacity and color transitions — restrained, 0.2–0.3s ease" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 20px 28px; background: var(--elara-bg); font-family: var(--font-body); display: flex; gap: 20px; align-items: flex-start; }
+  .item { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+  .demo { height: 48px; display: flex; align-items: center; justify-content: center; border: 0.5px solid var(--color-border); cursor: default; }
+  .label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--elara-stone); }
+  .desc { font-size: 9px; color: var(--elara-ink); opacity: 0.45; }
+
+  .demo-opacity { background: var(--elara-linen); font-size: 12px; font-weight: 400; font-family: var(--font-body); text-transform: uppercase; letter-spacing: 0.12em; opacity: 0.55; transition: opacity 0.2s ease; }
+  .demo-opacity:hover { opacity: 1; }
+  .demo-btn { background: var(--elara-ink); color: var(--elara-bg); font-family: var(--font-body); font-size: 11px; font-weight: 400; text-transform: uppercase; letter-spacing: 0.14em; transition: background-color 0.2s ease; }
+  .demo-btn:hover { background: var(--elara-stone); }
+  .demo-reveal { background: var(--elara-linen); font-size: 12px; font-family: var(--font-display); font-weight: 300; color: var(--elara-ink); position: relative; overflow: hidden; }
+  .demo-reveal span { transition: opacity 0.2s ease, transform 0.3s ease; display: block; }
+  .demo-reveal:hover span { opacity: 0; transform: translateY(-8px); }
+  .demo-reveal::after { content: "View details"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: var(--elara-ink); color: var(--elara-bg); font-family: var(--font-body); font-size: 10px; text-transform: uppercase; letter-spacing: 0.14em; opacity: 0; transform: translateY(8px); transition: opacity 0.2s ease, transform 0.3s ease; }
+  .demo-reveal:hover::after { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+  <div class="item">
+    <div class="demo demo-opacity">Collections</div>
+    <div class="label">Nav opacity</div>
+    <div class="desc">0.55 → 1 · 0.2s ease</div>
+  </div>
+  <div class="item">
+    <div class="demo demo-btn">Subscribe</div>
+    <div class="label">Button color</div>
+    <div class="desc">Ink → Stone · 0.2s ease</div>
+  </div>
+  <div class="item">
+    <div class="demo demo-reveal"><span>Arno Tote</span></div>
+    <div class="label">Card reveal</div>
+    <div class="desc">Fade up · 0.3s ease</div>
+  </div>
+  <div class="item">
+    <div class="label">Durations</div>
+    <div class="desc" style="margin-top:6px;line-height:1.8">Fast: 0.2s<br>Base: 0.3s<br>Slow: 0.5s</div>
+    <div class="desc" style="margin-top:4px">Easing: ease (all)</div>
+  </div>
+</body>
+</html>

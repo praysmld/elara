@@ -1,0 +1,33 @@
+<!-- @dsCard group="Type" viewport="700x160" name="Letter Spacing" subtitle="All-caps label variants — spacing governs hierarchy" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 20px 28px; background: var(--elara-bg); display: flex; flex-direction: column; gap: 0; }
+  .row { display: flex; align-items: center; gap: 24px; padding: 12px 0; border-bottom: 0.5px solid var(--color-border-hairline); }
+  .row:last-child { border-bottom: none; }
+  .meta { font-family: var(--font-body); font-size: 9px; color: var(--elara-stone); min-width: 100px; flex-shrink: 0; }
+  .sample { font-family: var(--font-body); font-size: 11px; font-weight: 400; text-transform: uppercase; color: var(--elara-ink); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <span class="meta">Brand · 0.35em</span>
+    <span class="sample" style="letter-spacing:0.35em;font-size:16px;font-family:var(--font-display);font-weight:300">ELARA</span>
+  </div>
+  <div class="row">
+    <span class="meta">Marquee · 0.18em</span>
+    <span class="sample" style="letter-spacing:0.18em;opacity:0.45">Full-grain Florentine leather</span>
+  </div>
+  <div class="row">
+    <span class="meta">Eyebrow · 0.14em</span>
+    <span class="sample" style="letter-spacing:0.14em;color:var(--elara-stone)">Spring Collection 2025</span>
+  </div>
+  <div class="row">
+    <span class="meta">Nav · 0.12em</span>
+    <span class="sample" style="letter-spacing:0.12em;opacity:0.55">Collections · About · Craft</span>
+  </div>
+</body>
+</html>

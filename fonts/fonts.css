@@ -1,0 +1,11 @@
+/* ELARA — Web Fonts
+ *
+ * Loaded via Google Fonts CDN. If you need to self-host, download the
+ * variable-weight WOFF2 files from fonts.google.com and replace the
+ * @import with direct @font-face declarations pointing to local paths.
+ *
+ * Substitution note: Cormorant Garamond and DM Sans are exact matches
+ * to the brand spec — no substitutions were made.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400&display=swap');

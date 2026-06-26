@@ -1,0 +1,26 @@
+/* ELARA — Border & Surface Tokens
+ * Flat surfaces only. No drop shadows or gradients.
+ * All borders are either hairlines (0.5px) or standard (1–1.5px max).
+ */
+
+:root {
+  /* ── Border widths ────────────────────────────────────────── */
+  --border-hairline:  0.5px;
+  --border-thin:      1px;
+  --border-standard:  1.5px;  /* Maximum weight used */
+
+  /* ── Border styles ────────────────────────────────────────── */
+  --border-base:       var(--border-thin) solid var(--color-border);
+  --border-strong:     var(--border-thin) solid var(--color-border-strong);
+  --border-hairline-s: var(--border-hairline) solid var(--color-border-hairline);
+  --border-accent:     var(--border-thin) solid var(--elara-stone);
+  --border-dark:       var(--border-hairline) solid color-mix(in srgb, var(--elara-bg) 18%, transparent);
+
+  /* ── Corner radius ────────────────────────────────────────── */
+  --radius:       0px;   /* ELARA is flat — no rounded corners */
+  --radius-pill:  999px; /* Tags / badges only                  */
+
+  /* ── Shadows ──────────────────────────────────────────────── */
+  /* None. ELARA uses zero drop shadows — borders only. */
+  --shadow-none:  none;
+}

@@ -1,0 +1,47 @@
+/* ELARA — Typography Tokens
+ * Two families only: Cormorant Garamond (display) + DM Sans (body/UI).
+ * All-caps reserved for labels, eyebrows, and navigation.
+ */
+
+:root {
+  /* ── Font families ────────────────────────────────────────── */
+  --font-display:   'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body:      'DM Sans', system-ui, -apple-system, sans-serif;
+
+  /* ── Font weights ─────────────────────────────────────────── */
+  --fw-light:    300; /* @kind other */
+  --fw-regular:  400; /* @kind other */
+
+  /* ── Type scale — display (Cormorant Garamond) ────────────── */
+  --text-display-xl:  clamp(64px, 6vw, 92px);   /* Hero headline       */
+  --text-display-lg:  clamp(48px, 4.5vw, 64px); /* Section hero        */
+  --text-display-md:  46px;                       /* Section heading     */
+  --text-display-sm:  36px;                       /* Sub-section         */
+
+  /* ── Type scale — headings (Cormorant Garamond) ──────────── */
+  --text-heading-lg:  44px;  /* Craft / philosophy headings */
+  --text-heading-md:  36px;  /* Newsletter / CTA heading    */
+  --text-heading-sm:  22px;  /* Product card name           */
+
+  /* ── Type scale — body (DM Sans) ─────────────────────────── */
+  --text-body-lg:   18px;
+  --text-body-md:   16px;
+  --text-body-sm:   13px;
+  --text-body-xs:   12px;   /* product material desc       */
+
+  /* ── Label / UI (DM Sans, always uppercase) ──────────────── */
+  --text-label-lg:  12px;
+  --text-label-sm:  11px;
+
+  /* ── Letter spacing ───────────────────────────────────────── */
+  --ls-nav:      0.12em; /* @kind other */ /* Navigation links         */
+  --ls-label:    0.14em; /* @kind other */ /* Standard all-caps label  */
+  --ls-eyebrow:  0.18em; /* @kind other */ /* Marquee / eyebrow copy   */
+  --ls-brand:    0.35em; /* @kind other */ /* ELARA wordmark           */
+
+  /* ── Line heights ─────────────────────────────────────────── */
+  --lh-display:  1.08; /* @kind other */
+  --lh-heading:  1.2; /* @kind other */
+  --lh-body:     1.65; /* @kind other */
+  --lh-label:    1.4; /* @kind other */
+}
